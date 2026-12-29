@@ -45,12 +45,16 @@ A lightweight menu bar utility (~5 MB RAM) written in pure Swift that converts D
 
 ---
 
-## Installation
+## Installation & Privacy Setup (macOS)
 
-### Option 1: Download Prebuilt App
-1. Go to [**Releases**](../../releases) and download `DS4Touchpad-macOS.zip`.
-2. Unzip and drag `TouchpadTray.app` into `/Applications/`.
-3. **Bypass Gatekeeper (Ad-Hoc Signed App):** Because this app is not notarized with a paid Apple Developer ID, macOS will block the first launch. Run this command in Terminal to remove the quarantine flag:
-   ```bash
-   xattr -cr /Applications/TouchpadTray.app
-
+1. Download `DS4Touchpad-macOS.zip` from [**Releases**](../../releases), unzip it, and drag `TouchpadTray.app` into `/Applications/`.
+2. **Allow Unidentified Developer (Gatekeeper):**
+   - Double-click `TouchpadTray.app` in `/Applications/` — macOS will show a warning that the developer cannot be verified. Click **Done / Cancel**.
+   - Open **System Settings → Privacy & Security**, scroll down to the **Security** section, and click **Open Anyway** next to `TouchpadTray`.
+   - *(Alternative via Terminal: run `xattr -cr /Applications/TouchpadTray.app`)*
+3. **Grant Required Privacy Permissions:**
+   Stay in **System Settings → Privacy & Security** and add `/Applications/TouchpadTray.app` to **both** sections:
+   - **Input Monitoring:** Click `+`, choose `/Applications/TouchpadTray.app`, and switch it **On**.
+   - **Accessibility:** Click `+`, choose `/Applications/TouchpadTray.app`, and switch it **On**.
+4. **Restart the App:**
+   Quit `TouchpadTray` from the menu bar icon (`Quit`) and open it again from `/Applications/` so the new permissions take effect.
