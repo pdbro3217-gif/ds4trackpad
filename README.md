@@ -4,10 +4,7 @@
 
 A lightweight menu bar utility (~5 MB RAM) written in pure Swift that converts DualShock 4 touchpad input into native macOS pointer movement, clicks, and smooth two-finger scrolling over **Bluetooth** and **USB** — without touching analog sticks or face buttons.
 
-![Platform](https://shields.io)
-![Language](https://shields.io)
-![License](https://shields.io)
-![RAM](https://shields.io)
+
 
 ---
 
