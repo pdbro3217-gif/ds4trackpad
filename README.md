@@ -58,3 +58,4 @@ A lightweight menu bar utility (~5 MB RAM) written in pure Swift that converts D
    - **Accessibility:** Click `+`, choose `/Applications/TouchpadTray.app`, and switch it **On**.
 4. **Restart the App:**
    Quit `TouchpadTray` from the menu bar icon (`Quit`) and open it again from `/Applications/` so the new permissions take effect.
+   Co-authored-by: Gemini
